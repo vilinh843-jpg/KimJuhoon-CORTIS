@@ -1385,15 +1385,12 @@ button, input, textarea, select {
 
         <div class="preview-grid">
           <div class="preview-stage">
-            <!-- Mẫu Banner Thông Báo -->
-            <div class="jhn-sys-banner">
-              <div class="jhn-sys-hd">
-                <span>OFF THE RECORD · THÔNG BÁO</span>
-                <span class="jhn-sys-tag">16/10/2026 · 23:40</span>
-              </div>
-              <div class="jhn-sys-title">Tin nhắn lúc 23:40 từ phòng tập Yongsan</div>
-              <p class="jhn-sys-txt">Buổi tập cuối ngày của CORTIS vừa khép lại. Juhoon rời hành lang tầng tập và mở kênh trò chuyện riêng với bạn.</p>
-            </div>
+            <!-- Mẫu Dòng Thông Báo Markdown Blockquote -->
+            <blockquote style="margin:0 0 14px;padding:10px 14px;border-left:3px solid #BE185D;background:#FDF2F8;border-radius:0 8px 8px 0;font-size:13px;line-height:1.55;color:#18181B;">
+              <div style="font-weight:700;color:#BE185D;margin-bottom:2px;">OFF THE RECORD · THÔNG BÁO · <code>16/10/2026 · 23:40</code></div>
+              <div style="font-weight:700;margin-bottom:2px;">Tin nhắn lúc 23:40 từ phòng tập Yongsan</div>
+              <div>Buổi tập cuối ngày của CORTIS vừa khép lại. Juhoon rời hành lang tầng tập và mở kênh trò chuyện riêng với bạn.</div>
+            </blockquote>
 
             <!-- Mẫu Điện Thoại 4 Tab CSS Radio -->
             <div class="jhn-device" aria-label="Xem trước điện thoại tương tác 4 tab">
@@ -1415,7 +1412,7 @@ button, input, textarea, select {
                       <span style="color:#DB2777;font-size:18px;" aria-hidden="true">‹</span>
                       <div class="jhn-avt" aria-hidden="true">JH</div>
                       <div>
-                        <div style="font-size:13.5px;font-weight:700;">choco_0103 (Juhoon)</div>
+                        <div style="font-size:13.5px;font-weight:700;">jh_offrec (Juhoon)</div>
                         <div style="font-size:11px;color:#16A34A;">● Vừa hoạt động</div>
                       </div>
                     </div>
@@ -1453,7 +1450,7 @@ button, input, textarea, select {
                     <div class="jhn-list">
                       <details class="jhn-card" open>
                         <summary>Juhoon · 22:15 (Weverse)</summary>
-                        <p style="margin:6px 0 0;">"Tập xong rồi, mọi người ngủ sớm nhé. Đêm nay trời hơi lạnh thật 🐢"</p>
+                        <p style="margin:6px 0 0;">"Nghỉ giải lao chút rồi mình vào sửa nốt đoạn bridge với anh Martin. Đêm nay trời hơi lạnh, mọi người ngủ sớm nhé 🐢"</p>
                       </details>
                       <div class="jhn-card"><strong>Bình luận fan:</strong> "Dạo này Juhoon hay nhắc thời tiết tối khuya ghê, dễ thương quá!"</div>
                     </div>
@@ -1500,8 +1497,8 @@ button, input, textarea, select {
             <div class="cmd-item">
               <code class="cmd-code">/notice</code>
               <div class="cmd-desc">
-                <strong>Thẻ Thông Báo Hệ Thống</strong>
-                <span>Gọi thẻ thông báo cột mốc mới nhất bất cứ lúc nào (cũng tự động xuất hiện khi chuyển chặng hoặc có biến động quan trọng).</span>
+                <strong>Dòng Thông Báo Hệ Thống (Markdown)</strong>
+                <span>Gọi dòng thông báo cột mốc mới nhất ngay trong khung chat (cũng tự động xuất hiện khi chuyển chặng hoặc có biến động quan trọng).</span>
               </div>
             </div>
             <div class="cmd-item">
@@ -1642,20 +1639,86 @@ button, input, textarea, select {
 
 Hãy DỪNG CÂU CHUYỆN NGAY TẠI ĐÂY.
 - KHÔNG đẩy cốt truyện thêm, KHÔNG viết tiếp cảnh hay lời thoại mới.
-- KHÔNG dùng thẻ XML hay mã HTML (chỉ dùng văn bản thuần, đề mục và gạch đầu dòng rõ ràng).
-- KHÔNG tóm tắt qua loa, KHÔNG bịa thêm chi tiết chưa xảy ra. Chỗ nào không chắc ghi rõ [Chưa rõ - cần người chơi bổ sung].
+- KHÔNG dùng bất kỳ thẻ XML hay mã HTML nào trong toàn bộ bản tổng kết này (chỉ dùng văn bản thuần, đề mục và gạch đầu dòng rõ ràng để tôi dễ đọc, rà soát và chỉnh sửa trước khi mang sang phòng chat mới).
+- TUYỆT ĐỐI KHÔNG tóm tắt qua loa, KHÔNG gộp chung đại khái và KHÔNG bịa thêm chi tiết chưa từng xảy ra. Nếu có chi tiết nào bạn không còn nhớ chắc chắn, ghi thẳng là [Chưa rõ - cần người chơi bổ sung].
 
-Hãy viết bản HỒ SƠ CHUYỂN SINH đầy đủ theo đúng 10 MỤC:
-I. MỐC THỜI GIAN &amp; ĐỊA ĐIỂM HIỆN TẠI (Thứ, Ngày/Tháng/Năm, Giờ Seoul, thời tiết, địa điểm)
-II. HỒ SƠ NHÂN VẬT CỦA TÔI &amp; TRẠNG THÁI HIỆN TẠI (trang phục, đồ vật, bí mật đã/chưa lộ)
-III. CHẶNG TÌNH CẢM &amp; QUY ƯỚC BÍ MẬT VỚI KIM JUHOON (chặng 1–5, xưng hô, mật mã, kỷ vật/demo)
-IV. BIÊN NIÊN SỬ DIỄN BIẾN CHI TIẾT (từng sự kiện theo thứ tự thời gian, các pha suýt lộ)
-V. TÂM LÝ KIM JUHOON &amp; TƯỜNG LỬA NHẬN THỨC (điều Juhoon ĐÃ biết vs CHƯA biết, ghi chú sáng tác)
-VI. TÌNH HÌNH 4 THÀNH VIÊN CORTIS &amp; ANH QUẢN LÝ PARK (Martin, James, Seonghyeon, Keonho, Manager Park — mức độ nghi ngờ &amp; bằng chứng cụ thể nếu có)
+Hãy viết một bản HỒ SƠ CHUYỂN SINH thật đầy đủ, sắc nét và chính xác tuyệt đối theo đúng 10 MỤC dưới đây:
+
+====================================================================
+I. MỐC THỜI GIAN &amp; ĐỊA ĐIỂM HIỆN TẠI
+====================================================================
+- Thứ, Ngày/Tháng/Năm &amp; Khung giờ cụ thể tại Seoul (vd: Thứ Sáu, 16/10/2026 · 23:40 — không ghi "Ngày thứ 1"):
+- Thời tiết, ánh sáng và không khí hiện tại:
+- Địa điểm chính xác (phố/quán cà phê/ven sông Hàn/phòng tập/ký túc xá/hội trường...):
+
+====================================================================
+II. HỒ SƠ NHÂN VẬT CỦA TÔI &amp; TRẠNG THÁI HIỆN TẠI
+====================================================================
+- Tên, tuổi, công việc/việc học tại Seoul, ngoại hình/trang phục đang mặc:
+- Đồ vật đang mang theo (điện thoại, tai nghe, lightstick, đồ Juhoon tặng...):
+- Tâm trạng hiện tại và những chi tiết cá nhân mới phát sinh trong quá trình chơi:
+- Bí mật riêng của nhân vật tôi (ghi rõ phần nào ĐÃ lộ cho Juhoon, phần nào CHƯA lộ):
+
+====================================================================
+III. CHẶNG TÌNH CẢM &amp; QUY ƯỚC BÍ MẬT VỚI KIM JUHOON
+====================================================================
+- Chặng tình cảm hiện tại (Chặng 1 đến Chặng 5) và mối quan hệ đã chính thức gọi tên hay chưa:
+- Cách xưng hô hiện tại giữa hai người (ngoài đời và trong tin nhắn):
+- Các quy ước ngầm, mật mã nhắn tin, ký hiệu riêng trên sân khấu hoặc nguyên tắc giữ kín hai người đã đặt ra:
+- Những kỷ vật, bản demo chưa phát hành, bức ảnh hoặc tin nhắn ghim quan trọng nhất giữa hai người:
+
+====================================================================
+IV. BIÊN NIÊN SỬ DIỄN BIẾN CHI TIẾT (THEO TRÌNH TỰ THỜI GIAN)
+====================================================================
+Chia toàn bộ câu chuyện từ ngày đầu tiên đến hiện tại thành từng CHẶNG / SỰ KIỆN rõ ràng (không nén nhiều ngày thành 1 câu):
+- Thời điểm &amp; địa điểm diễn ra từng cuộc gặp, tin nhắn quan trọng hoặc sự kiện sân khấu/fansign.
+- Những khoảnh khắc bước ngoặt, hiểu lầm nhỏ (nếu có) và cách hai người giải quyết.
+- Những pha suýt bị phát hiện đã từng xảy ra và kết quả xử lý.
+
+====================================================================
+V. TÂM LÝ KIM JUHOON &amp; TƯỜNG LỬA NHẬN THỨC
+====================================================================
+- Trạng thái cảm xúc, áp lực lịch trình/sáng tác hiện tại của Juhoon:
+- ĐIỀU JUHOON ĐÃ BIẾT về tôi (kèm nguồn rõ ràng: trực tiếp thấy, trực tiếp nghe hay tôi kể):
+- ĐIỀU JUHOON TUYỆT ĐỐI CHƯA BIẾT (hoặc đang suy đoán nhầm):
+- Những ghi chú/ý tưởng bài hát mới nhất Juhoon đã ghi vào sổ tay sáng tác:
+
+====================================================================
+VI. TÌNH HÌNH 4 THÀNH VIÊN CORTIS &amp; ANH QUẢN LÝ PARK
+====================================================================
+Ghi rõ cho TỪNG NGƯỜI (Martin, James, Seonghyeon, Keonho, Anh Quản Lý Park):
+1. Hoạt động/lịch trình gần đây của họ trong truyện.
+2. Mức độ biết hoặc nghi ngờ về mối quan hệ của Juhoon (ghi rõ BẰNG CHỨNG CỤ THỂ họ từng thấy/nghe nếu có; nếu chưa thấy gì thì ghi rõ "Hoàn toàn chưa biết").
+3. Những tương tác trực tiếp (nếu có) giữa họ và nhân vật của tôi.
+
+====================================================================
 VII. LỊCH TRÌNH CORTIS, WEVERSE &amp; DƯ LUẬN CÔNG KHAI
-VIII. LỜI HỨA, CUỘC HẸN &amp; CÁC ĐỊA ĐIỂM QUEN THUỘC TẠI SEOUL
-IX. KHUNG HÌNH ĐÓNG BĂNG CỦA CẢNH HIỆN TẠI (không gian, vị trí, đạo cụ trên tay, trích nguyên văn 2–4 câu cuối trước khi dừng)
-X. GHI CHÚ VĂN PHONG, NHỊP ĐỘ &amp; THỎA THUẬN OOC</pre>
+====================================================================
+- Lịch trình sắp tới của CORTIS (thu âm, comeback, show âm nhạc, fansign, Weverse Live):
+- Các bài đăng Weverse / X đáng chú ý đã xuất hiện trong truyện và phản ứng của fan:
+- Có tin đồn hay dấu vết nào ngoài công khai cần lưu ý hay không:
+
+====================================================================
+VIII. LỜI HỨA, CUỘC HẸN &amp; CÁC ĐỊA ĐIỂM QUEN THUỘC
+====================================================================
+- Các cuộc hẹn hoặc lời hứa sắp tới giữa hai người (ở đâu, khi nào, hẹn làm gì):
+- Danh sách những góc hẹn kín tại Seoul hai người đã từng đi cùng nhau và kỷ niệm gắn liền:
+
+====================================================================
+IX. KHUNG HÌNH ĐÓNG BĂNG CỦA CẢNH HIỆN TẠI (ĐỂ NỐI MẠCH LIỀN LẠC)
+====================================================================
+Mô tả thật chính xác khoảnh khắc ngay trước khi tôi gửi lệnh chuyển sinh:
+- Không gian vật lý chi tiết: đang ở đâu, ánh sáng, âm thanh, thời tiết, ai đang đứng/ngồi gần đó.
+- Vị trí của tôi và Juhoon (hoặc đang nhắn tin/gọi điện cách xa nhau), đạo cụ trên tay mỗi người.
+- Bầu không khí cảm xúc ngay lúc dừng.
+- Trích chính xác 2–4 câu hành động hoặc câu thoại/tin nhắn CUỐI CÙNG vừa diễn ra trước lúc dừng để phòng chat mới nối thẳng mượt mà, không nhảy cóc hay lặp lại cảnh.
+
+====================================================================
+X. GHI CHÚ VĂN PHONG, NHỊP ĐỘ &amp; THỎA THUẬN OOC
+====================================================================
+- Tông truyện đang giữ (chữa lành, hồi hộp nhẹ, ngọt ngào, hài ký túc xá...):
+- Mức độ dài đang dùng (/length 1|2|3) và nhịp độ hợp gu người chơi:
+- Mọi yêu cầu/điều chỉnh OOC từng nhắc trong phòng chat cũ cần tiếp tục tuân thủ:</pre>
           </div>
 
           <div class="output-panel">
